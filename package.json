@@ -4,7 +4,7 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "dev": "node --watch index.js"
+    "dev": "node init && node --watch index.js"
   },
   "dependencies": {
     "bcrypt": "^5.1.1",
